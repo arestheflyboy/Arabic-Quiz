@@ -1,2 +1,0 @@
-# Arabic-Quiz
-Arabic Quiz
